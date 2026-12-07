@@ -1,5 +1,5 @@
 {% set name = "cuda-profiler-api" %}
-{% set version = "13.5.25" %}
+{% set version = "13.5.76" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -13,10 +13,10 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "63dbdc39ef4fc892f94b8f10c65de41fed0fa4a7f5585e418eccdf68674e1976" %}  # [linux64]
-{% set sha256 = "bb1e367d8e31aa361ab8b5ec7d3139aa98f4fdde801816641608c46c01f2f184" %}  # [aarch64]
-{% set sha256 = "af57c44ed06758ae8767dd6a0ff4ceaa85da2a037894981a59c1a9a18e81dfe6" %}  # [win64]
-{% set sha256 = "d28a8686980ee2f4604299121cb35e45265c6d730aa1bd3c152a016da543f299" %}  # [win and arm64]
+{% set sha256 = "a3f464af85361933d7aabf83eb6852c5c8e5849d999b22ff72b61b50b8e03527" %}  # [linux64]
+{% set sha256 = "ae4a1508b5910e0f5be24b545d4302105d9db15d0a8e848a666efd6e448bd3c2" %}  # [aarch64]
+{% set sha256 = "c7eeb37aa10774bc47806fc9f269e3791bda0c633d8698d0c802e423ac40c87e" %}  # [win64]
+{% set sha256 = "8dfbd3c266ee65b33cb02efb02b52ae24bc9be4715a281aaf6edca7f63601470" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}
